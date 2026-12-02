@@ -67,7 +67,7 @@ cd arttu-app
 npm install
 ```
 
-Firebase configuration is read from a `.env` file at the project root. Vue CLI exposes every `VUE_APP_*` variable to the client bundle, and `src/firebase.js` expects these seven keys, all taken from the Firebase console under *Project settings > Your apps*:
+Firebase configuration is read from a `.env` file at the project root (copy `.env.example` and fill it in; `.env` is git-ignored). Vue CLI exposes every `VUE_APP_*` variable to the client bundle, and `src/firebase.js` expects these seven keys, all taken from the Firebase console under *Project settings > Your apps*:
 
 ```
 VUE_APP_FIREBASE_API_KEY=
